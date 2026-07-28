@@ -35,7 +35,7 @@ The CyberDeck is designed for:
 |-----------|---------|
 | Raspberry Pi 4 | Any RAM variant (2GB minimum recommended) |
 | MicroSD Card | 16GB minimum, Class 10 or faster |
-| Ethernet cable | For internet passthrough from your router |
+| Ethernet cable | For internet access during setup or update |
 | Power supply | Official Pi 4 USB-C power supply recommended |
 | Admin computer | Windows PC with PuTTY installed for SSH access |
 
@@ -61,7 +61,7 @@ Internet
 [WiFi Clients — phones, laptops, IoT devices]
 ```
 
-The Pi sits between your router and your WiFi clients, routing internet traffic through Ethernet while hosting local services on the `192.168.4.x` subnet.
+The Pi will serve web pages while hosting local services on the `192.168.4.x` subnet.
 
 ---
 
