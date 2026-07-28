@@ -11,7 +11,6 @@ The CyberDeck is a headless, self-contained Raspberry Pi 4 server that broadcast
 
 Once powered on, it automatically:
 - Broadcasts a WPA2-secured WiFi access point
-- Shares internet access from its Ethernet connection to WiFi clients
 - Serves a web-based status page
 - Provides file sharing via Samba
 - Runs an MQTT message broker for IoT devices
