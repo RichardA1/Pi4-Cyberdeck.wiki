@@ -1,7 +1,7 @@
 # CyberDeck — Project Introduction
 **Platform:** Raspberry Pi 4  
 **OS:** Debian 13 "Trixie" (Raspberry Pi OS Lite 64-bit)  
-**Hostname:** pi4-cyberdeck  
+**Hostname:** cyberdeck-pi4
 
 ---
 
